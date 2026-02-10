@@ -1,0 +1,80 @@
+/* Toggle Button */
+.sidebar-toggle {
+  position: fixed;
+  top: 25px;
+  right: 30px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #6a0dad;
+  font-weight: bold;
+  z-index: 2000;
+  transition: transform 0.3s;
+}
+
+.sidebar-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* Overlay */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1500;
+}
+
+/* Sidebar Panel */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100vh;
+  background: #ffffff;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+  padding: 60px 30px;
+  transition: right 0.4s ease;
+  z-index: 1800;
+  font-family: "Poppins", sans-serif;
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+/* Sidebar Title */
+.sidebar-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #6a0dad;
+  margin-bottom: 30px;
+}
+
+/* Sidebar Links */
+.sidebar-links {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-links li {
+  margin-bottom: 20px;
+}
+
+.sidebar-links a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #333;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.sidebar-links a:hover {
+  color: #6a0dad;
+  transform: translateX(6px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 220px;
+  }
+}
